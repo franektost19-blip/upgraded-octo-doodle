@@ -1,0 +1,4 @@
+{"schemaVersion":1,"id":"colorgrade","version":"${version}","name":"Color Saturation",
+"description":"World colour grading: saturation, vibrance, contrast, brightness, tint + presets.",
+"environment":"client","entrypoints":{"client":["pl.colorgrade.ColorGradeMod"]},
+"mixins":["colorgrade.mixins.json"],"depends":{"fabricloader":">=0.16.0","minecraft":"1.21.4","fabric-api":"*","java":">=21"}}

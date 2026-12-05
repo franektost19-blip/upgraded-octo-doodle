@@ -1,0 +1,6 @@
+{"vertex":"minecraft:post/screenquad","fragment":"colorgrade:post/grade",
+"samplers":[{"name":"In"}],
+"uniforms":[{"name":"Sat","type":"float","count":1,"values":[1.0]},{"name":"Vib","type":"float","count":1,"values":[0.0]},
+{"name":"Con","type":"float","count":1,"values":[1.0]},{"name":"Bri","type":"float","count":1,"values":[0.0]},
+{"name":"TintStr","type":"float","count":1,"values":[0.0]},{"name":"TintR","type":"float","count":1,"values":[1.0]},
+{"name":"TintG","type":"float","count":1,"values":[0.6]},{"name":"TintB","type":"float","count":1,"values":[0.2]}]}
